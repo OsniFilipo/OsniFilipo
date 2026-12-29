@@ -9,9 +9,9 @@
 
 ### 📊 Junior Data Analyst | Analista de Dados Júnior
 
-I use data to decide what comes first. With SQL and Python, I show which purchases to review, which customers to contact, and why.
+I use data to decide what comes first. With SQL and Python, I show which orders to check, which customers to contact, and why.
 
-Uso dados para decidir o que vem primeiro. Com SQL e Python, mostro quais compras revisar, quais clientes procurar e por quê.
+Uso dados para decidir o que vem primeiro. Com SQL e Python, mostro quais pedidos olhar, quais clientes procurar e por quê.
 
 ### 🌐 [Visit my portfolio website | Conheça meu site: osnifilipo.github.io](https://osnifilipo.github.io)
 
@@ -56,9 +56,17 @@ Currently developing my skills in:
 
 ## 📁 Projects | Projetos
 
-Here you will find practical projects focused on data analysis, business intelligence and data visualization.
+Three highlights. The full list is on my website.
 
-Aqui você encontrará projetos práticos voltados à análise de dados, inteligência de negócios e visualização de informações.
+Três destaques. A lista completa está no meu site.
+
+### 📦 [Late Deliveries in E-commerce | Atrasos de entrega no e-commerce](https://github.com/OsniFilipo/olist-late-deliveries-sql)
+
+Why do late orders get such bad reviews? Analysis of 95,195 real deliveries from Olist. With the same delay, customers still waiting for the package gave 1.6 stars, and those who already had it gave 3.1.
+
+Por que pedidos atrasados recebem notas tão ruins? Análise de 95.195 entregas reais da Olist. Com o mesmo atraso, quem ainda esperava o pacote deu nota 1,6, e quem já tinha recebido deu 3,1.
+
+**Tools | Ferramentas:** SQL (PostgreSQL), Python, Pandas, Matplotlib
 
 ### 💳 [Card Fraud Detection | Detecção de fraude em cartão](https://github.com/OsniFilipo/fraud-detection-sql)
 
@@ -68,22 +76,6 @@ Quais compras uma equipe antifraude deve checar primeiro? Análise em SQL de 283
 
 **Tools | Ferramentas:** SQL (SQLite), Python, Pandas, Scikit-learn, Matplotlib
 
-### 📊 [Customer Churn Analysis | Análise de Churn de Clientes](https://github.com/OsniFilipo/customer-churn-analysis)
-
-Which customers are most likely to leave a telecom company? Data cleaning, exploratory analysis and a model that finds 78% of the customers who churn.
-
-Quais clientes têm maior risco de cancelar? Limpeza de dados, análise exploratória e um modelo que encontra 78% dos clientes que cancelam.
-
-**Tools | Ferramentas:** Python, Pandas, Matplotlib, Scikit-learn
-
-### 🚢 [Who Survived the Titanic? | Quem sobreviveu ao Titanic?](https://github.com/OsniFilipo/titanic-survival-analysis)
-
-Analysis of 891 passengers by sex, class and age. 74% of women survived, compared with 19% of men.
-
-Análise de 891 passageiros por sexo, classe e idade. 74% das mulheres sobreviveram, contra 19% dos homens.
-
-**Tools | Ferramentas:** Python, Pandas, Matplotlib
-
 ### 🃏 [Stronger or Just More Complex? 26 Years of Yu-Gi-Oh! Cards | Mais fortes ou só mais complexas? 26 anos de cartas de Yu-Gi-Oh!](https://github.com/OsniFilipo/yugioh-card-evolution)
 
 Analysis of 13,762 cards released from 1999 to 2025. ATK hardly explains the change: effect text became almost 5 times longer.
@@ -91,6 +83,8 @@ Analysis of 13,762 cards released from 1999 to 2025. ATK hardly explains the cha
 Análise de 13.762 cartas lançadas de 1999 a 2025. O ataque quase não explica a mudança: o texto dos efeitos ficou quase 5 vezes maior.
 
 **Tools | Ferramentas:** Python, Pandas, Matplotlib
+
+### 📚 [See all projects by category and level | Ver todos os projetos por categoria e nível](https://osnifilipo.github.io/#projects)
 
 ## 📈 GitHub Statistics | Estatísticas
 
