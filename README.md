@@ -1,4 +1,9 @@
-<img src="https://user-images.githubusercontent.com/70382532/138322189-2db8df52-9dcb-40a0-88a8-c365466bd33d.gif">
+<a href="https://osnifilipo.github.io">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png">
+    <img alt="Osni Filipo | Data analysis with SQL and Python" src="assets/banner-light.png" width="100%">
+  </picture>
+</a>
 
 <a href="https://www.linkedin.com/in/osni-filipo/"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello%2C+I'm+Osni+Filipo!" alt="Typing SVG" /></a>
 
