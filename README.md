@@ -1,59 +1,83 @@
 <img src="https://user-images.githubusercontent.com/70382532/138322189-2db8df52-9dcb-40a0-88a8-c365466bd33d.gif">
 
- <a href="https://www.linkedin.com/in/osni-filipo-66a62a1a2"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Ol%C3%A1+sou+o+Osni+Filipo;Seja+Bem-Vindo+ao+meu+Github" alt="Typing SVG" /></a>
+<a href="https://www.linkedin.com/in/osni-filipo-66a62a1a2"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello%2C+I'm+Osni+Filipo!" alt="Typing SVG" /></a>
 
-# <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExNDNlNTQ5NGZkNTk1NjA4OTY3MGFkNzkyZjE4ODAyMjIzOTU5ZjBlNSZlcD12MV9pbnRlcm5hbF9naWZzX2dpZklkJmN0PWc/W6dIxdifzUO92lRfu4/giphy.gif" width="25"> Explorando o Mundo da Tecnologia no GitHub
+### 📊 Aspiring Data Analyst | Business Intelligence | Data Analytics
 
-Bem-vindo ao repositório do GitHub de Osni Filipo, um lugar onde a paixão pela tecnologia se encontra com a inovação e a criatividade! Prepare-se para mergulhar em um universo repleto de projetos incríveis, recursos úteis e conhecimentos valiosos.
+---
 
-## 🌐 Descubra a essência da tecnologia
+Welcome to my GitHub portfolio! I'm building my career in Data Analytics, developing skills to transform raw data into meaningful insights and support data-driven decisions.
 
-Este repositório é uma vitrine do trabalho dedicado e da experiência de Osni Filipo, que abrange uma variedade de tópicos empolgantes, como desenvolvimento de software, ciência de dados, inteligência artificial, aprendizado de máquina, IoT e muito mais. Aqui, você encontrará projetos estimulantes e soluções criativas que desafiam os limites da inovação tecnológica.
+Seja bem-vindo ao meu portfólio! Estou construindo minha carreira na área de Análise de Dados, desenvolvendo habilidades para transformar dados em informações relevantes e apoiar a tomada de decisões.
 
-## 👨‍🚀 Projetos inspiradores
+## 🎯 About Me | Sobre mim
 
-Prepare-se para se maravilhar com uma coleção de projetos de destaque, cuidadosamente elaborados para demonstrar a habilidade e a paixão de Osni Filipo pela tecnologia. Cada projeto é uma combinação impressionante de criatividade e habilidades técnicas, oferecendo soluções inovadoras para desafios do mundo real. Prepare-se para se inspirar e descobrir novas possibilidades!
+- 📊 Focused on Data Analytics and Business Intelligence.
+- 📚 Continuously learning and developing analytical skills.
+- 🔎 Interested in data exploration, visualization and business insights.
+- 🚀 Building practical projects to develop my professional portfolio.
 
-## 📈 Recursos para o sucesso
+**Em português:**
 
-Além dos projetos, este repositório oferece uma ampla variedade de recursos úteis para aprimorar suas habilidades tecnológicas. Aqui, você encontrará tutoriais detalhados, artigos perspicazes e exemplos práticos que o ajudarão a expandir seus conhecimentos e aprofundar seu domínio das mais recentes tecnologias. Esteja preparado para aprender, crescer e alcançar o sucesso no mundo da tecnologia.
+- Foco em Análise de Dados e Business Intelligence.
+- Aprendizado contínuo e desenvolvimento de habilidades analíticas.
+- Interesse em exploração, visualização e interpretação de dados.
+- Desenvolvendo projetos práticos para meu portfólio profissional.
 
-## <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"> Canal do Youtube
+## 🛠️ Technologies & Tools | Tecnologias e Ferramentas
 
+Currently developing my skills in:
 
-  Tenho o meu canal no <a href="https://www.youtube.com/channel/UCfcHP173bUZB_yjRZOIAceg"><i>YouTube</i></a><span> lá tem o `conteúdo` de programação com aplicação com o <a href="https://www.figma.com/@osnifilipo"><i>Figma</i></a><span> , tutorial e tenho a cominidade no <a href="https://www.figma.com/@osnifilipo"><i>Figma</i></a><span> aonde está o meu projetos de Design Ux.
+| Technology      | Focus                               |
+| --------------- | ----------------------------------- |
+| Microsoft Excel | Data Analysis & Data Cleaning       |
+| SQL             | Data Querying & Database Management |
+| Power BI        | Dashboards & Business Intelligence  |
+| Python          | Data Analysis & Automation          |
 
-  <div align="center">
-    <a href="https://github.com/OsniFilipo">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api?username=osnifilipo&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=osnifilipo&layout=compact&langs_count=7&theme=tokyonight"/>
-  </div>
+<div>
+    <img alt="Microsoft Excel" title="Microsoft Excel" height="30" width="40" src="https://img.icons8.com/fluency/48/microsoft-excel-2019.png">
+    <img alt="MySQL" title="MySQL" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"> 
+    <img alt="Power BI" title="Power BI" height="30" width="40" src="https://img.icons8.com/fluency/48/power-bi-2021.png">
+    <img alt="Python" title="Python" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg">
 
-<div align="center" valign="top"><br>
-
-  <img align="center" alt="Oz-HTML" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="Oz-CSS" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="Oz-JavaScript" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="Oz-Rect" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg">
-  <img align="center" alt="Oz-Flutter" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg">
-  <img align="center" alt="Oz-Dart" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dart/dart-original.svg">
-  <img align="center" alt="Oz-Figma" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg">
-  <img align="center" alt="Oz-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">
-  <img align="center" alt="Oz-MySql" height="30" width="40" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg">     
-          
 </div>
 
-<div align="center" valign="top"><br>
-  
-  <a href="https://www.youtube.com/channel/UCfcHP173bUZB_yjRZOIAceg" target="_blank"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" target="_blank"></a>
-  <a href="https://www.instagram.com/osni.filipo/" target="_blank"><img src="https://img.shields.io/badge/-Instagram-%23E4405F?style=for-the-badge&logo=instagram&logoColor=white" target="_blank"></a>
-  <!-- <a href="https://www.facebook.com/pr.eduardoribeiro" target="_blank"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" target="_blank"></a>  -->
-  <a href="https://www.linkedin.com/in/osni-filipo-66a62a1a2" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
- 
+## 📁 Projects | Projetos
+
+Here you will find practical projects focused on data analysis, business intelligence and data visualization.
+
+Aqui você encontrará projetos práticos voltados à análise de dados, inteligência de negócios e visualização de informações.
+
+*Projects are being developed and will be added as my portfolio evolves.*
+
+## 📈 GitHub Statistics | Estatísticas
+
 <div align="center">
-  
-![Snake animation](https://github.com/osnifilipo/osnifilipo/blob/output/github-contribution-grid-snake.svg)
-  
+  <a href="https://github.com/OsniFilipo">
+    <img
+      height="195"
+      alt="Estatísticas do GitHub de Osni Filipo"
+      src="https://github-readme-stats-one.vercel.app/api?username=osnifilipo&amp;show_icons=true&amp;theme=tokyonight&amp;include_all_commits=true&amp;count_private=true&amp;hide_border=true"
+    />
+    <img
+      height="195"
+      alt="Principais linguagens utilizadas por Osni Filipo"
+      src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=osnifilipo&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight&amp;hide_border=true&amp;hide=Jupyter%20Notebook"
+    />
+  </a>
 </div>
+
+## 🤝 Connect with Me | Entre em contato
+
+I'm always open to connecting with professionals, sharing knowledge, discussing Data Analytics, and exploring new opportunities.
+
+Estou sempre aberto a conectar-me com profissionais da área, trocar conhecimentos, conversar sobre Análise de Dados e explorar novas oportunidades profissionais.
+
+**Feel free to reach out! | Fique à vontade para entrar em contato!**
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/osni-filipo-66a62a1a2" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  &nbsp;&nbsp;
+  <a href="mailto:osnifilipo@gmail.com?subject=Professional%20Contact"><img src="https://img.icons8.com/color/48/gmail-new.png" alt="E-mail" width="32" height="32"></a>
+</p>
