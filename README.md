@@ -1,8 +1,8 @@
 <img src="https://user-images.githubusercontent.com/70382532/138322189-2db8df52-9dcb-40a0-88a8-c365466bd33d.gif">
 
-<a href="https://www.linkedin.com/in/osni-filipo-66a62a1a2"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello%2C+I'm+Osni+Filipo!" alt="Typing SVG" /></a>
+<a href="https://www.linkedin.com/in/osni-filipo/"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello%2C+I'm+Osni+Filipo!" alt="Typing SVG" /></a>
 
-### 📊 Aspiring Data Analyst | Business Intelligence | Data Analytics
+### 📊 Junior Data Analyst | Business Intelligence | Data Analytics
 
 ---
 
@@ -49,7 +49,29 @@ Here you will find practical projects focused on data analysis, business intelli
 
 Aqui você encontrará projetos práticos voltados à análise de dados, inteligência de negócios e visualização de informações.
 
-*Projects are being developed and will be added as my portfolio evolves.*
+### 📊 [Customer Churn Analysis | Análise de Churn de Clientes](https://github.com/OsniFilipo/An-lise-de-Churn-de-Clientes)
+
+Which customers are most likely to leave a telecom company? Data cleaning, exploratory analysis and a model that finds 78% of the customers who churn.
+
+Quais clientes têm maior risco de cancelar? Limpeza de dados, análise exploratória e um modelo que encontra 78% dos clientes que cancelam.
+
+**Tools | Ferramentas:** Python, Pandas, Matplotlib, Scikit-learn
+
+### 🚢 [Who Survived the Titanic? | Quem sobreviveu ao Titanic?](https://github.com/OsniFilipo/An-lise-Explorat-ria-de-Dados-do-Titanic)
+
+Analysis of 891 passengers by sex, class and age. 74% of women survived, compared with 19% of men.
+
+Análise de 891 passageiros por sexo, classe e idade. 74% das mulheres sobreviveram, contra 19% dos homens.
+
+**Tools | Ferramentas:** Python, Pandas, Matplotlib
+
+### 🃏 [Did Yu-Gi-Oh! Cards Get Stronger? | As cartas de Yu-Gi-Oh! ficaram mais fortes?](https://github.com/OsniFilipo/Analysis-Card-Game-Yu-Gi-Oh)
+
+Analysis of 13,762 cards released from 1999 to 2025. ATK hardly explains the change: effect text became almost 5 times longer.
+
+Análise de 13.762 cartas lançadas de 1999 a 2025. O ataque quase não explica a mudança: o texto dos efeitos ficou quase 5 vezes maior.
+
+**Tools | Ferramentas:** Python, Pandas, Matplotlib
 
 ## 📈 GitHub Statistics | Estatísticas
 
@@ -63,7 +85,7 @@ Aqui você encontrará projetos práticos voltados à análise de dados, intelig
     <img
       height="195"
       alt="Principais linguagens utilizadas por Osni Filipo"
-      src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=osnifilipo&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight&amp;hide_border=true&amp;hide=Jupyter%20Notebook"
+      src="https://github-readme-stats-one.vercel.app/api/top-langs/?username=osnifilipo&amp;layout=compact&amp;langs_count=6&amp;theme=tokyonight&amp;hide_border=true"
     />
   </a>
 </div>
@@ -77,7 +99,7 @@ Estou sempre aberto a conectar-me com profissionais da área, trocar conheciment
 **Feel free to reach out! | Fique à vontade para entrar em contato!**
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/osni-filipo-66a62a1a2" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/osni-filipo/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   &nbsp;&nbsp;
   <a href="mailto:osnifilipo@gmail.com?subject=Professional%20Contact"><img src="https://img.icons8.com/color/48/gmail-new.png" alt="E-mail" width="32" height="32"></a>
 </p>
