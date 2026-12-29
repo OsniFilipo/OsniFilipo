@@ -2,13 +2,19 @@
 
 <a href="https://www.linkedin.com/in/osni-filipo/"><img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&pause=1000&width=435&lines=Hello%2C+I'm+Osni+Filipo!" alt="Typing SVG" /></a>
 
-### 📊 Junior Data Analyst | Business Intelligence | Data Analytics
+### 📊 Junior Data Analyst | Analista de Dados Júnior
+
+I use data to decide what comes first. With SQL and Python, I show which purchases to review, which customers to contact, and why.
+
+Uso dados para decidir o que vem primeiro. Com SQL e Python, mostro quais compras revisar, quais clientes procurar e por quê.
+
+### 🌐 [Visit my portfolio website | Conheça meu site: osnifilipo.github.io](https://osnifilipo.github.io)
+
+Case studies with charts, in English and Portuguese.
+
+Estudos de caso com gráficos, em inglês e português.
 
 ---
-
-Welcome to my GitHub portfolio! I'm building my career in Data Analytics, developing skills to transform raw data into meaningful insights and support data-driven decisions.
-
-Seja bem-vindo ao meu portfólio! Estou construindo minha carreira na área de Análise de Dados, desenvolvendo habilidades para transformar dados em informações relevantes e apoiar a tomada de decisões.
 
 ## 🎯 About Me | Sobre mim
 
