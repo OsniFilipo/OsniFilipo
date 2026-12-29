@@ -49,6 +49,14 @@ Here you will find practical projects focused on data analysis, business intelli
 
 Aqui você encontrará projetos práticos voltados à análise de dados, inteligência de negócios e visualização de informações.
 
+### 💳 [Card Fraud Detection | Detecção de fraude em cartão](https://github.com/OsniFilipo/fraud-detection-sql)
+
+Which purchases should a fraud team check first? SQL analysis of 283,726 real purchases and a model that finds 75% of the frauds on the test day with only 200 alerts. It also compares card fraud in Brazil and Europe.
+
+Quais compras uma equipe antifraude deve checar primeiro? Análise em SQL de 283.726 compras reais e um modelo que acha 75% das fraudes do dia de teste com só 200 alertas. Também compara a fraude em cartão no Brasil e na Europa.
+
+**Tools | Ferramentas:** SQL (SQLite), Python, Pandas, Scikit-learn, Matplotlib
+
 ### 📊 [Customer Churn Analysis | Análise de Churn de Clientes](https://github.com/OsniFilipo/customer-churn-analysis)
 
 Which customers are most likely to leave a telecom company? Data cleaning, exploratory analysis and a model that finds 78% of the customers who churn.
