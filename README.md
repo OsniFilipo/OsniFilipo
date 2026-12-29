@@ -65,7 +65,7 @@ Análise de 891 passageiros por sexo, classe e idade. 74% das mulheres sobrevive
 
 **Tools | Ferramentas:** Python, Pandas, Matplotlib
 
-### 🃏 [Did Yu-Gi-Oh! Cards Get Stronger? | As cartas de Yu-Gi-Oh! ficaram mais fortes?](https://github.com/OsniFilipo/Analysis-Card-Game-Yu-Gi-Oh)
+### 🃏 [Stronger or Just More Complex? 26 Years of Yu-Gi-Oh! Cards | Mais fortes ou só mais complexas? 26 anos de cartas de Yu-Gi-Oh!](https://github.com/OsniFilipo/yugioh-card-evolution)
 
 Analysis of 13,762 cards released from 1999 to 2025. ATK hardly explains the change: effect text became almost 5 times longer.
 
