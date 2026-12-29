@@ -49,7 +49,7 @@ Here you will find practical projects focused on data analysis, business intelli
 
 Aqui você encontrará projetos práticos voltados à análise de dados, inteligência de negócios e visualização de informações.
 
-### 📊 [Customer Churn Analysis | Análise de Churn de Clientes](https://github.com/OsniFilipo/An-lise-de-Churn-de-Clientes)
+### 📊 [Customer Churn Analysis | Análise de Churn de Clientes](https://github.com/OsniFilipo/customer-churn-analysis)
 
 Which customers are most likely to leave a telecom company? Data cleaning, exploratory analysis and a model that finds 78% of the customers who churn.
 
@@ -57,7 +57,7 @@ Quais clientes têm maior risco de cancelar? Limpeza de dados, análise explorat
 
 **Tools | Ferramentas:** Python, Pandas, Matplotlib, Scikit-learn
 
-### 🚢 [Who Survived the Titanic? | Quem sobreviveu ao Titanic?](https://github.com/OsniFilipo/An-lise-Explorat-ria-de-Dados-do-Titanic)
+### 🚢 [Who Survived the Titanic? | Quem sobreviveu ao Titanic?](https://github.com/OsniFilipo/titanic-survival-analysis)
 
 Analysis of 891 passengers by sex, class and age. 74% of women survived, compared with 19% of men.
 
