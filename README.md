@@ -86,6 +86,9 @@ Análise de 13.762 cartas lançadas de 1999 a 2025. O ataque quase não explica 
 
 ### 📚 [See all projects by category and level | Ver todos os projetos por categoria e nível](https://osnifilipo.github.io/#projects)
 
+
+<!--
+
 ## 📈 GitHub Statistics | Estatísticas
 
 <div align="center">
@@ -102,6 +105,7 @@ Análise de 13.762 cartas lançadas de 1999 a 2025. O ataque quase não explica 
     />
   </a>
 </div>
+-->
 
 ## 🤝 Connect with Me | Entre em contato
 
